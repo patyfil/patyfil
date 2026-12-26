@@ -1,4 +1,4 @@
-<h1><img src="https://imgur.com/CTPzCrS.gif" height=25px width=25px> Hello World <img src="https://imgur.com/TFzFv3D.gif" height=20px width=20px></h1>  
+<h1><img src="https://i.imgur.com/CTPzCrS.gif" height=25px width=25px> Hello World <img src="https://i.imgur.com/TFzFv3D.gif" height=20px width=20px></h1>  
 <h1 align="left">Olá <img src="https://raw.githubusercontent.com/kaueMarques/kaueMarques/master/hi.gif" height="30px">, eu sou <i>Patrícia!</i> </h1>
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=patyfil&color=yellow" alt="Profile views" /> </p>
 
@@ -35,11 +35,11 @@
 <code><img height="32" src="https://www.svgrepo.com/show/349474/php.svg" alt="PHP"/></code>
 <code><img height="32" src="https://www.vectorlogo.zone/logos/python/python-icon.svg" alt="Python"/></code>
 <code><img height="32" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/django/django-plain.svg" alt="Django"/></code>
-<code><img height="32" src="https://github.com/gilbarbara/logos/blob/main/logos/selenium.svg" alt="Selenium"/></code>
+<code><img height="32" src="https://raw.githubusercontent.com/gilbarbara/logos/main/logos/selenium.svg" alt="Selenium"/></code>
 <code><img height="32" src="https://www.svgrepo.com/show/353949/jupyter.svg" alt="Jupyter"/></code>
 <code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" alt="Windows Terminal"/></code>
 
-[![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=patyfil&layout=compact&theme=radical)](https://github.com/patyfil/github-readme-stats)
+[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=patyfil&layout=compact&theme=radical)](https://github.com/patyfil)
 <!-- <code><img height="32" src="" alt="Redux"/></code> -->
 
 ## 💿 &nbsp;Sistema Operacional/SO:  
@@ -47,17 +47,21 @@
 ![Linux](https://img.shields.io/badge/-Linux-16C60C?style=flat-square&logo=linux&logoColor=black)
 
 <!-- <p align="left">
-<img width="500em" src="https://github-readme-stats.vercel.app/api?username=patyfil&&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="patricia's stats"/>  <br><br>
-<img width="500em" src="https://github-readme-stats.vercel.app/api/top-langs/?username=patyfil&layout=compact&theme=radical" alt="patricia's most languages"/>  
+<img width="500em" src="https://github-stats-extended.vercel.app/api?username=patyfil&&show_icons=true&theme=radical&include_all_commits=true&count_private=true" alt="patricia's stats"/>  <br><br>
+<img width="500em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=patyfil&layout=compact&theme=radical" alt="patricia's most languages"/>  
 </p>-->
 
 ## :gear: &nbsp;GitHub Analytics
-![Anurag's GitHub stats](https://github-readme-stats.vercel.app/api?username=patyfil&show_icons=true&theme=radical&count_private=true)
-[![GitHub Streak](http://github-readme-streak-stats.herokuapp.com?user=patyfil&theme=radical&date_format=j%20M%5B%20Y%5D)](https://git.io/streak-stats)
+![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=patyfil&show_icons=true&theme=radical&count_private=true)
+[![GitHub Streak](https://streak-stats.demolab.com/?user=patyfil&theme=radical&date_format=j%20M%5B%20Y%5D)](https://streak-stats.demolab.com/)
 
 
 
-![Snake animation](https://github.com/patyfil/patyfil/blob/output/github-contribution-grid-snake.svg)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/patyfil/patyfil/output/github-contribution-grid-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/patyfil/patyfil/output/github-contribution-grid-snake.svg" />
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/patyfil/patyfil/output/github-contribution-grid-snake.svg" />
+</picture>
 
 
   
