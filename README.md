@@ -74,7 +74,7 @@ Tecnologias Utilizadas: Markdown
 Responsiva: Sim  
 <!-- Código: [GitHub](https://github.com/patyfil/cs50-cc50-harvard) -->
 
-Deploy: <a href="https://patyfil.pythonanywhere.com/login/ " target="_blank">Receitas para compartilhar</a>   
+Receitas para compartilhar   
 Tecnologias Utilizadas: HTML, CSS, JavaScript, jQuery, Django, Python.  
 Responsiva: Sim  
 <!-- Código: [GitHub]()  -->
@@ -90,7 +90,7 @@ Tecnologias Utilizadas: HTML, CSS.
 Responsiva: Sim  
 
 Deploy: <a href="https://eclos.netlify.app/" target="_blank">Éclos - Landing page - WoMakersCode</a>  
-Código: [GitHub](https://github.com/patyfil/site-eclos)  
+Código: GitHub (privado)  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim  
 
@@ -98,7 +98,7 @@ Responsiva: Sim
 
 Rede social WeCode    
 Código: [GitHub](https://github.com/patyfil/curso-php)  
-[Design Patterns com PHP 7](https://github.com/patyfil/design-patterns-php7): Desenvolva com as melhores soluções.    
+Design Patterns com PHP 7: Desenvolva com as melhores soluções.    
 Tecnologias Utilizadas: HTML, CSS, PHP, MySql, PhpMyAdmin.  
 Responsiva: Sim  
 
@@ -130,7 +130,7 @@ Responsiva: Sim
 Código: [GitHub](https://github.com/patyfil/7DaysOfCode-Alura-JavaScript)  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 
-Deploy: <a href="https://clube-do-livro-prioli-karnal.vercel.app/" target="_blank">React: desenvolvendo com JavaScript (Site Clube do Livro - Gabriela Prioli e Karnal)</a>  
+React: desenvolvendo com JavaScript (Site Clube do Livro - Gabriela Prioli e Karnal)  
 Código: [GitHub](https://github.com/patyfil/clube-do-livro-prioli-karnal)   
 Tecnologias Utilizadas: HTML, CSS, JavaScript, React  
 Responsiva: Sim 
@@ -154,6 +154,6 @@ Responsiva: Sim  -->
 
 
 <p align="right">
-    <a href="https://github.com/patyfil/indice/tree/main">Índice completo</a>
+    Índice completo
 </p>
 
