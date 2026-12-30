@@ -74,7 +74,7 @@ Tecnologias Utilizadas: Markdown
 Responsiva: Sim  
 <!-- Código: [GitHub](https://github.com/patyfil/cs50-cc50-harvard) -->
 
-Receitas para compartilhar   
+Deploy: <a href="https://patyfil2.pythonanywhere.com/" target="_blank">Receitas para compartilhar</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript, jQuery, Django, Python.  
 Responsiva: Sim  
 <!-- Código: [GitHub]()  -->
