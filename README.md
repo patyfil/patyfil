@@ -4,11 +4,11 @@
 
 <br> 
 
-[![Github Badge](https://img.shields.io/badge/-Github-FFF?style=flat-square&logo=Github&logoColor=black&link=https://github.com/patyfil)](https://github.com/patyfil)
-[![Linkedin Badge](https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&logo=Linkedin&logoColor=white&link=https://www.linkedin.com/in/patyfil/)](https://www.linkedin.com/in/patyfil/)
-[![Gmail Badge](https://img.shields.io/badge/-Gmail-c14438?style=flat-square&logo=Gmail&logoColor=white&link=mailto:patyfil@gmail.com)](mailto:patyfil@gmail.com)
-[![youtube Badge](https://img.shields.io/badge/-Youtube-white?style=flat-square&logo=Youtube&logoColor=red&link=https://bit.ly/laboratoriomaker)](https://bit.ly/laboratoriomaker)
-[![instagram](https://img.shields.io/badge/-Instagram-white?style=flat-square&logo=Instagram&logoColor=05122A?&link=https://instagram.com/laboratorio.maker)](https://instagram.com/laboratorio.maker)
+<a href="https://github.com/patyfil" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Github-FFF?style=flat-square&amp;logo=Github&amp;logoColor=black&amp;link=https://github.com/patyfil" alt="Github Badge"></a>
+<a href="https://www.linkedin.com/in/patyfil/" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-LinkedIn-blue?style=flat-square&amp;logo=Linkedin&amp;logoColor=white&amp;link=https://www.linkedin.com/in/patyfil/" alt="Linkedin Badge"></a>
+<a href="mailto:patyfil@gmail.com" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Gmail-c14438?style=flat-square&amp;logo=Gmail&amp;logoColor=white&amp;link=mailto:patyfil@gmail.com" alt="Gmail Badge"></a>
+<a href="https://bit.ly/laboratoriomaker" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Youtube-white?style=flat-square&amp;logo=Youtube&amp;logoColor=red&amp;link=https://bit.ly/laboratoriomaker" alt="youtube Badge"></a>
+<a href="https://instagram.com/laboratorio.maker" target="_blank" rel="noopener noreferrer"><img src="https://img.shields.io/badge/-Instagram-white?style=flat-square&amp;logo=Instagram&amp;logoColor=05122A?&amp;link=https://instagram.com/laboratorio.maker" alt="instagram"></a>
 
 
 <br>  
@@ -39,7 +39,7 @@
 <code><img height="32" src="https://www.svgrepo.com/show/353949/jupyter.svg" alt="Jupyter"/></code>
 <code><img height="32" src="https://raw.githubusercontent.com/github/explore/80688e429a7d4ef2fca1e82350fe8e3517d3494d/topics/terminal/terminal.png" alt="Windows Terminal"/></code>
 
-[![Top Langs](https://github-stats-extended.vercel.app/api/top-langs/?username=patyfil&layout=compact&theme=radical)](https://github.com/patyfil)
+<a href="https://github.com/patyfil" target="_blank" rel="noopener noreferrer"><img src="https://github-stats-extended.vercel.app/api/top-langs/?username=patyfil&amp;layout=compact&amp;theme=radical" alt="Top Langs"></a>
 <!-- <code><img height="32" src="" alt="Redux"/></code> -->
 
 ## 💿 &nbsp;Sistema Operacional/SO:  
@@ -53,7 +53,7 @@
 
 ## :gear: &nbsp;GitHub Analytics
 ![Anurag's GitHub stats](https://github-stats-extended.vercel.app/api?username=patyfil&show_icons=true&theme=radical&count_private=true)
-[![GitHub Streak](https://streak-stats.demolab.com/?user=patyfil&theme=radical&date_format=j%20M%5B%20Y%5D)](https://streak-stats.demolab.com/)
+<a href="https://streak-stats.demolab.com/" target="_blank" rel="noopener noreferrer"><img src="https://streak-stats.demolab.com/?user=patyfil&amp;theme=radical&amp;date_format=j%20M%5B%20Y%5D" alt="GitHub Streak"></a>
 
 
 
@@ -69,27 +69,27 @@
 
 ## 🔭 Projetos pessoais:
 
-Deploy: <a href="https://patyfil.github.io/cs50-cc50-harvard/" target="_blank">Curso Harvard - CS50 (EM CONSTRUÇÃO)</a>  
+Deploy: <a href="https://patyfil.github.io/cs50-cc50-harvard/" target="_blank" rel="noopener noreferrer">Curso Harvard - CS50 (EM CONSTRUÇÃO)</a>  
 Tecnologias Utilizadas: Markdown  
 Responsiva: Sim  
-<!-- Código: [GitHub](https://github.com/patyfil/cs50-cc50-harvard) -->
+<!-- Código: <a href="https://github.com/patyfil/cs50-cc50-harvard" target="_blank" rel="noopener noreferrer">GitHub</a> -->
 
-Deploy: <a href="https://patyfil2.pythonanywhere.com/" target="_blank">Receitas para compartilhar</a>  
+Deploy: <a href="https://patyfil2.pythonanywhere.com/" target="_blank" rel="noopener noreferrer">Receitas para compartilhar</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript, jQuery, Django, Python.  
 Responsiva: Sim  
 <!-- Código: [GitHub]()  -->
 
-Deploy: <a href="https://patyfil.github.io/laboratorio-maker/" target="_blank">Landing Page Laboratório Maker</a>   
-Código: [GitHub](https://github.com/patyfil/laboratorio-maker)  
+Deploy: <a href="https://patyfil.github.io/laboratorio-maker/" target="_blank" rel="noopener noreferrer">Landing Page Laboratório Maker</a>   
+Código: <a href="https://github.com/patyfil/laboratorio-maker" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim  
 
-Deploy: <a href="https://patyfil.github.io/TelaLogin-RedeSocial-HTML-CSS/" target="_blank">Tela de Login Rede Social</a>  
-Código: [GitHub](https://github.com/patyfil/TelaLogin-RedeSocial-HTML-CSS)  
+Deploy: <a href="https://patyfil.github.io/TelaLogin-RedeSocial-HTML-CSS/" target="_blank" rel="noopener noreferrer">Tela de Login Rede Social</a>  
+Código: <a href="https://github.com/patyfil/TelaLogin-RedeSocial-HTML-CSS" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS.    
 Responsiva: Sim  
 
-Deploy: <a href="https://eclos.netlify.app/" target="_blank">Éclos - Landing page - WoMakersCode</a>  
+Deploy: <a href="https://eclos.netlify.app/" target="_blank" rel="noopener noreferrer">Éclos - Landing page - WoMakersCode</a>  
 Código: GitHub (privado)  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim  
@@ -97,57 +97,57 @@ Responsiva: Sim
 ## Curso Programador Web 216h - Qualifica Mais Emprega Mais
 
 Rede social WeCode    
-Código: [GitHub](https://github.com/patyfil/curso-php)  
+Código: <a href="https://github.com/patyfil/curso-php" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Design Patterns com PHP 7: Desenvolva com as melhores soluções.    
 Tecnologias Utilizadas: HTML, CSS, PHP, MySql, PhpMyAdmin.  
 Responsiva: Sim  
 
 ## RocktSeat
 
-Deploy: <a href="https://nlw-copa-qatar-trilha-explorer-rocketseat.vercel.app/" target="_blank">Calendário Jogos da Copa Qatar</a>  
-Código: [GitHub](https://github.com/patyfil/NLW-CopaQatar-Trilha-Explorer-Rocketseat)  
+Deploy: <a href="https://nlw-copa-qatar-trilha-explorer-rocketseat.vercel.app/" target="_blank" rel="noopener noreferrer">Calendário Jogos da Copa Qatar</a>  
+Código: <a href="https://github.com/patyfil/NLW-CopaQatar-Trilha-Explorer-Rocketseat" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim  
 
-Deploy: <a href="https://patyfil.github.io/linkMeusProjetos/" target="_blank">Agregador de links para usar como cartão de visitas online!</a>  
-Código: [GitHub](https://github.com/patyfil/linkMeusProjetos)  
+Deploy: <a href="https://patyfil.github.io/linkMeusProjetos/" target="_blank" rel="noopener noreferrer">Agregador de links para usar como cartão de visitas online!</a>  
+Código: <a href="https://github.com/patyfil/linkMeusProjetos" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim 
 
 ## Alura
 
-Deploy: <a href="https://javascript-robotron.vercel.app" target="_blank">Robotron</a>  
-Código: [GitHub](https://github.com/patyfil/Alura-JavaScript-Robotron)  
+Deploy: <a href="https://javascript-robotron.vercel.app" target="_blank" rel="noopener noreferrer">Robotron</a>  
+Código: <a href="https://github.com/patyfil/Alura-JavaScript-Robotron" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim 
 
-Deploy: <a href="https://patyfil.github.io/svg-css-animacao/" target="_blank">Verão (Curso de Vetores e Animação com SVG: trabalhando com CSS e JavaScript)</a>  
-Código: [GitHub](https://github.com/patyfil/svg-css-animacao)  
+Deploy: <a href="https://patyfil.github.io/svg-css-animacao/" target="_blank" rel="noopener noreferrer">Verão (Curso de Vetores e Animação com SVG: trabalhando com CSS e JavaScript)</a>  
+Código: <a href="https://github.com/patyfil/svg-css-animacao" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim 
 
 #7DaysOfCode: 👩🏽‍💻 Lógica de Programação  
-Código: [GitHub](https://github.com/patyfil/7DaysOfCode-Alura-JavaScript)  
+Código: <a href="https://github.com/patyfil/7DaysOfCode-Alura-JavaScript" target="_blank" rel="noopener noreferrer">GitHub</a>  
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 
 React: desenvolvendo com JavaScript (Site Clube do Livro - Gabriela Prioli e Karnal)  
-Código: [GitHub](https://github.com/patyfil/clube-do-livro-prioli-karnal)   
+Código: <a href="https://github.com/patyfil/clube-do-livro-prioli-karnal" target="_blank" rel="noopener noreferrer">GitHub</a>   
 Tecnologias Utilizadas: HTML, CSS, JavaScript, React  
 Responsiva: Sim 
 
 ## Dev em dobro  
-Deploy: <a href="https://patyfil.github.io/pokemon/" target="_blank">Pokedéx</a>  
-Código: [GitHub](https://github.com/patyfil/pokemon)   
+Deploy: <a href="https://patyfil.github.io/pokemon/" target="_blank" rel="noopener noreferrer">Pokedéx</a>  
+Código: <a href="https://github.com/patyfil/pokemon" target="_blank" rel="noopener noreferrer">GitHub</a>   
 Tecnologias Utilizadas: HTML, CSS, JavaScript.  
 Responsiva: Sim  
 
 ## Código para testar Media Query  
-Deploy: <a href="https://patyfil.github.io/cod-para-testar-media-query/ " target="_blank">Media Query</a>  
-Código: [GitHub](https://github.com/patyfil/cod-para-testar-media-query)  
+Deploy: <a href="https://patyfil.github.io/cod-para-testar-media-query/ " target="_blank" rel="noopener noreferrer">Media Query</a>  
+Código: <a href="https://github.com/patyfil/cod-para-testar-media-query" target="_blank" rel="noopener noreferrer">GitHub</a>  
 
 
 
-<!-- Deploy: <a href="https://" target="_blank"></a>  
+<!-- Deploy: <a href="https://" target="_blank" rel="noopener noreferrer"></a>  
 Código: [GitHub]()   
 Tecnologias Utilizadas: HTML, CSS, JavaScript, Firebase  
 Responsiva: Sim  -->
